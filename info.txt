@@ -1,0 +1,8 @@
+`1. check for version : git --version
+
+2. initialize the git repo : git init
+
+3. check status: git status
+git add . : it is used to add all files in git
+
+
